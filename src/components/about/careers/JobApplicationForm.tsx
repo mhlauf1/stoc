@@ -25,6 +25,25 @@ const optionalHint = (
   <span className="text-neutral-500 font-normal">(optional)</span>
 );
 
+function FormSectionHeading({
+  children,
+  showDividerAbove = true,
+}: {
+  children: React.ReactNode;
+  showDividerAbove?: boolean;
+}) {
+  return (
+    <h3
+      style={{ letterSpacing: "2px" }}
+      className={`uppercase text-neutral-500 text-xs ${
+        showDividerAbove ? "border-t border-neutral-200 pt-6" : ""
+      }`}
+    >
+      {children}
+    </h3>
+  );
+}
+
 function TextField({
   name,
   label,
@@ -266,6 +285,11 @@ export default function JobApplicationForm({
       </div>
 
       {isOpenApplication && (
+        <FormSectionHeading showDividerAbove={false}>
+          Role preferences
+        </FormSectionHeading>
+      )}
+      {isOpenApplication && (
         <div className="grid gap-6 md:grid-cols-2">
           <SelectField
             name="desiredLevel"
@@ -280,6 +304,9 @@ export default function JobApplicationForm({
         </div>
       )}
 
+      <FormSectionHeading showDividerAbove={isOpenApplication}>
+        Your details
+      </FormSectionHeading>
       <div className="grid gap-6 md:grid-cols-2">
         <TextField name="fullName" label="Full name" autoComplete="name" />
         <TextField
@@ -312,6 +339,7 @@ export default function JobApplicationForm({
         />
       </div>
 
+      <FormSectionHeading>Experience</FormSectionHeading>
       <RadioGroup name="cpaStatus" legend="CPA" options={CPA_STATUS_OPTIONS} />
 
       <RadioGroup
@@ -354,6 +382,7 @@ export default function JobApplicationForm({
         </div>
       </div>
 
+      <FormSectionHeading>Documents</FormSectionHeading>
       <div className="grid gap-6 md:grid-cols-2">
         <div className="flex flex-col">
           <label htmlFor="resume" className={labelClassName}>
@@ -390,6 +419,7 @@ export default function JobApplicationForm({
         </div>
       </div>
 
+      <FormSectionHeading>Anything else</FormSectionHeading>
       <div className="grid gap-6 md:grid-cols-2">
         <SelectField
           name="heardAboutUs"
@@ -420,13 +450,13 @@ export default function JobApplicationForm({
         </span>
       </label>
 
-      <div className="flex flex-col items-center gap-4 pt-2">
+      <div className="flex flex-col items-start gap-4 border-t border-neutral-200 pt-6">
         <div className="w-full md:w-auto">
           <PrimaryButton type="submit" disabled={submitting}>
             {submitting ? "Submitting…" : "Submit application"}
           </PrimaryButton>
         </div>
-        <p className="text-xs text-neutral-500 text-center max-w-xl">
+        <p className="text-xs text-neutral-500 max-w-xl leading-5">
           We use the information you provide to consider you for this role.
           See our{" "}
           <a href="/privacy-policy" className="underline">

@@ -8,7 +8,7 @@ import {
   JOB_POSTING_SLUGS_QUERY,
 } from "@/sanity/lib/queries";
 import type { JobPostingDetailDoc } from "@/sanity/lib/types";
-import PressReleaseBody from "@/components/insights/PressReleaseBody";
+import JobDescriptionBody from "@/components/about/careers/JobDescriptionBody";
 import JobApplicationForm from "@/components/about/careers/JobApplicationForm";
 import CaptureUtm from "@/components/about/careers/CaptureUtm";
 import {
@@ -81,102 +81,105 @@ export default async function JobPostingPage({
   return (
     <main className="bg-[#F7F7F7] min-h-screen">
       <CaptureUtm />
-      <div className="px-4 md:px-[5%] pt-[15vh] pb-16 md:pb-24 flex flex-col gap-12 md:gap-16">
-        <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_320px] lg:gap-16 lg:items-start">
-          <article className="flex flex-col gap-10 md:gap-12">
-            <header className="flex flex-col gap-4 max-w-3xl">
-              <Link
-                href="/about/careers"
-                className="inline-flex items-center gap-1.5 text-sm text-neutral-600 hover:text-[#16333A] transition-colors w-fit"
-              >
-                <ArrowLeft size={16} />
-                All openings
-              </Link>
-              <div className="flex items-center gap-4">
-                <div className="h-[1px] bg-neutral-300 w-[30px]" />
-                <span
-                  style={{ letterSpacing: "2px" }}
-                  className="uppercase text-neutral-600 text-xs"
-                >
-                  {jobPosting.department ?? "Careers"}
-                </span>
-              </div>
-              <h1 className="text-neutral-800 text-3xl md:text-4xl lg:text-5xl font-gambetta tracking-tight leading-tight">
-                {jobPosting.title}
-              </h1>
-              <p className="text-neutral-600 md:text-lg tracking-tight">
-                {roleFacts
-                  .filter((fact) => fact.label !== "Practice")
-                  .map((fact) => fact.value)
-                  .join(" · ")}
-              </p>
-              <a
-                href="#apply"
-                className="mt-2 inline-flex items-center justify-center gap-1.5 bg-[#18598b] hover:bg-[#59809f] text-white font-medium px-8 py-3 rounded-full transition-colors w-fit tracking-tight focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#18598b]"
-              >
-                Apply
-                <ArrowDown size={18} />
-              </a>
-            </header>
-
-            {jobPosting.description && (
-              <PressReleaseBody body={jobPosting.description} />
-            )}
-          </article>
-
-          <aside className="hidden lg:block sticky top-28">
-            <div className="rounded-2xl border border-neutral-200 bg-white p-6 flex flex-col gap-5">
-              <dl className="flex flex-col gap-4">
-                {roleFacts.map((fact) => (
-                  <div key={fact.label} className="flex flex-col gap-0.5">
-                    <dt
-                      style={{ letterSpacing: "2px" }}
-                      className="uppercase text-neutral-500 text-xs"
-                    >
-                      {fact.label}
-                    </dt>
-                    <dd className="text-neutral-800 tracking-tight">
-                      {fact.value}
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-              <a
-                href="#apply"
-                className="inline-flex items-center justify-center gap-1.5 bg-[#18598b] hover:bg-[#59809f] text-white font-medium px-6 py-3 rounded-full transition-colors tracking-tight focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#18598b]"
-              >
-                Apply for this role
-              </a>
-            </div>
-          </aside>
-        </div>
-
-        <section
-          id="apply"
-          aria-labelledby="apply-heading"
-          className="scroll-mt-28 flex flex-col gap-6 max-w-3xl"
-        >
-          <div className="flex flex-col gap-2">
-            <h2
-              id="apply-heading"
-              className="text-2xl md:text-3xl font-gambetta tracking-tight text-neutral-800"
+      <header className="bg-white border-b border-neutral-200">
+        <div className="px-4 md:px-[5%] pt-[15vh] pb-10 md:pb-14 flex flex-col gap-5">
+          <Link
+            href="/about/careers"
+            className="inline-flex items-center gap-1.5 text-sm text-neutral-600 hover:text-[#16333A] transition-colors w-fit"
+          >
+            <ArrowLeft size={16} />
+            All openings
+          </Link>
+          <div className="flex flex-col gap-3">
+            <span
+              style={{ letterSpacing: "2px" }}
+              className="uppercase text-neutral-500 text-xs"
             >
-              {jobPosting.isOpenApplication
-                ? "Submit an open application"
-                : `Apply for ${jobPosting.title}`}
-            </h2>
+              {jobPosting.department ?? "Careers"}
+            </span>
+            <h1 className="text-neutral-800 text-4xl md:text-5xl font-gambetta tracking-tight leading-tight">
+              {jobPosting.title}
+            </h1>
+          </div>
+          <div className="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
+            <a
+              href="#apply"
+              className="inline-flex items-center justify-center gap-1.5 bg-[#18598b] hover:bg-[#59809f] text-white font-medium px-8 py-3 rounded-full transition-colors w-fit tracking-tight focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#18598b]"
+            >
+              Apply
+              <ArrowDown size={18} />
+            </a>
             <p className="text-neutral-600 tracking-tight">
-              {jobPosting.isOpenApplication
-                ? "Tell us the level and office that fit you. We review applications on a rolling basis."
-                : `${jobPosting.department ?? "Transaction Advisory Services"} · ${locationLabel}`}
+              {roleFacts
+                .filter((fact) => fact.label !== "Practice")
+                .map((fact) => fact.value)
+                .join(" · ")}
             </p>
           </div>
-          <JobApplicationForm
-            jobPostingSlug={jobPosting.slug}
-            roleTitle={roleTitleForApplicant}
-            isOpenApplication={Boolean(jobPosting.isOpenApplication)}
-          />
-        </section>
+        </div>
+      </header>
+
+      <div className="px-4 md:px-[5%] py-12 md:py-16 lg:grid lg:grid-cols-[minmax(0,720px)_280px] lg:gap-16 lg:items-start">
+        <div className="flex flex-col gap-14 md:gap-16 min-w-0">
+          {jobPosting.description && (
+            <article>
+              <JobDescriptionBody body={jobPosting.description} />
+            </article>
+          )}
+
+          <section
+            id="apply"
+            aria-labelledby="apply-heading"
+            className="scroll-mt-28 flex flex-col gap-6"
+          >
+            <div className="flex flex-col gap-2">
+              <h2
+                id="apply-heading"
+                className="text-2xl md:text-3xl font-gambetta tracking-tight text-neutral-800"
+              >
+                {jobPosting.isOpenApplication
+                  ? "Submit an open application"
+                  : `Apply for ${jobPosting.title}`}
+              </h2>
+              <p className="text-neutral-600 tracking-tight">
+                {jobPosting.isOpenApplication
+                  ? "Tell us the level and office that fit you. We review applications on a rolling basis."
+                  : locationLabel}
+              </p>
+            </div>
+            <JobApplicationForm
+              jobPostingSlug={jobPosting.slug}
+              roleTitle={roleTitleForApplicant}
+              isOpenApplication={Boolean(jobPosting.isOpenApplication)}
+            />
+          </section>
+        </div>
+
+        <aside className="hidden lg:block sticky top-28">
+          <div className="rounded-2xl border border-neutral-200 bg-white p-6 flex flex-col gap-5">
+            <dl className="flex flex-col gap-4">
+              {roleFacts.map((fact) => (
+                <div key={fact.label} className="flex flex-col gap-0.5">
+                  <dt
+                    style={{ letterSpacing: "2px" }}
+                    className="uppercase text-neutral-500 text-xs"
+                  >
+                    {fact.label}
+                  </dt>
+                  <dd className="text-neutral-800 tracking-tight">
+                    {fact.value}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <a
+              href="#apply"
+              className="inline-flex items-center justify-center gap-1.5 bg-[#18598b] hover:bg-[#59809f] text-white font-medium px-6 py-3 rounded-full transition-colors tracking-tight focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#18598b]"
+            >
+              Apply for this role
+            </a>
+          </div>
+        </aside>
       </div>
     </main>
   );

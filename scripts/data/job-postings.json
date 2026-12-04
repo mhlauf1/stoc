@@ -10,76 +10,6 @@
     "description": [
       {
         "_type": "block",
-        "_key": "k0000",
-        "style": "h2",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k0001",
-            "text": "About STOC Advisory",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k0002",
-        "style": "normal",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k0003",
-            "text": "STOC Advisory is a transaction advisory firm serving private equity sponsors, independent sponsors, corporate development teams, founder-led businesses, investment banks and lenders in the middle market. The firm provides buy-side and sell-side financial due diligence, corporate development support, growth enablement, and finance and data intelligence services across the acquisition lifecycle.",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k0004",
-        "style": "normal",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k0005",
-            "text": "Since its founding in 2020, STOC has completed more than 900 transactions representing over $7 billion in aggregate value. The firm delivers partner-led engagements through a global team of more than 40 professionals, with offices in Baltimore, Dallas, Minneapolis, Nashville and Ponte Vedra Beach.",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k0006",
-        "style": "h2",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k0007",
-            "text": "Transaction Advisory Services",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k0008",
-        "style": "normal",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k0009",
-            "text": "TAS is central to STOC's development as an integrated M&A advisory platform. The firm continues to invest in its professionals and technology, including the development of Strata, a cloud-based quality of earnings platform.",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
         "_key": "k000a",
         "style": "h2",
         "markDefs": [],
@@ -679,6 +609,76 @@
             "marks": []
           }
         ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0000",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0001",
+            "text": "About STOC Advisory",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0002",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0003",
+            "text": "STOC Advisory is a transaction advisory firm serving private equity sponsors, independent sponsors, corporate development teams, founder-led businesses, investment banks and lenders in the middle market. The firm provides buy-side and sell-side financial due diligence, corporate development support, growth enablement, and finance and data intelligence services across the acquisition lifecycle.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0004",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0005",
+            "text": "Since its founding in 2020, STOC has completed more than 900 transactions representing over $7 billion in aggregate value. The firm delivers partner-led engagements through a global team of more than 40 professionals, with offices in Baltimore, Dallas, Minneapolis, Nashville and Ponte Vedra Beach.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0006",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0007",
+            "text": "Transaction Advisory Services",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0008",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0009",
+            "text": "TAS is central to STOC's development as an integrated M&A advisory platform. The firm continues to invest in its professionals and technology, including the development of Strata, a cloud-based quality of earnings platform.",
+            "marks": []
+          }
+        ]
       }
     ]
   },
@@ -691,76 +691,6 @@
     "isOpenApplication": false,
     "department": "Transaction Advisory Services",
     "description": [
-      {
-        "_type": "block",
-        "_key": "k002g",
-        "style": "h2",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k002h",
-            "text": "About STOC Advisory",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k002i",
-        "style": "normal",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k002j",
-            "text": "STOC Advisory is a transaction advisory firm serving private equity sponsors, independent sponsors, corporate development teams, founder-led businesses, investment banks and lenders in the middle market. The firm provides buy-side and sell-side financial due diligence, corporate development support, growth enablement, and finance and data intelligence services across the acquisition lifecycle.",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k002k",
-        "style": "normal",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k002l",
-            "text": "Since its founding in 2020, STOC has completed more than 900 transactions representing over $7 billion in aggregate value. The firm delivers partner-led engagements through a global team of more than 40 professionals, with offices in Baltimore, Dallas, Minneapolis, Nashville and Ponte Vedra Beach.",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k002m",
-        "style": "h2",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k002n",
-            "text": "Transaction Advisory Services",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k002o",
-        "style": "normal",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k002p",
-            "text": "TAS is central to STOC's development as an integrated M&A advisory platform. The firm continues to invest in its professionals and technology, including the development of Strata, a cloud-based quality of earnings platform.",
-            "marks": []
-          }
-        ]
-      },
       {
         "_type": "block",
         "_key": "k002q",
@@ -1346,6 +1276,76 @@
             "marks": []
           }
         ]
+      },
+      {
+        "_type": "block",
+        "_key": "k002g",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k002h",
+            "text": "About STOC Advisory",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k002i",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k002j",
+            "text": "STOC Advisory is a transaction advisory firm serving private equity sponsors, independent sponsors, corporate development teams, founder-led businesses, investment banks and lenders in the middle market. The firm provides buy-side and sell-side financial due diligence, corporate development support, growth enablement, and finance and data intelligence services across the acquisition lifecycle.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k002k",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k002l",
+            "text": "Since its founding in 2020, STOC has completed more than 900 transactions representing over $7 billion in aggregate value. The firm delivers partner-led engagements through a global team of more than 40 professionals, with offices in Baltimore, Dallas, Minneapolis, Nashville and Ponte Vedra Beach.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k002m",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k002n",
+            "text": "Transaction Advisory Services",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k002o",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k002p",
+            "text": "TAS is central to STOC's development as an integrated M&A advisory platform. The firm continues to invest in its professionals and technology, including the development of Strata, a cloud-based quality of earnings platform.",
+            "marks": []
+          }
+        ]
       }
     ]
   },
@@ -1358,76 +1358,6 @@
     "isOpenApplication": false,
     "department": "Transaction Advisory Services",
     "description": [
-      {
-        "_type": "block",
-        "_key": "k004u",
-        "style": "h2",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k004v",
-            "text": "About STOC Advisory",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k004w",
-        "style": "normal",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k004x",
-            "text": "STOC Advisory is a transaction advisory firm serving private equity sponsors, independent sponsors, corporate development teams, founder-led businesses, investment banks and lenders in the middle market. The firm provides buy-side and sell-side financial due diligence, corporate development support, growth enablement, and finance and data intelligence services across the acquisition lifecycle.",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k004y",
-        "style": "normal",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k004z",
-            "text": "Since its founding in 2020, STOC has completed more than 900 transactions representing over $7 billion in aggregate value. The firm delivers partner-led engagements through a global team of more than 40 professionals, with offices in Baltimore, Dallas, Minneapolis, Nashville and Ponte Vedra Beach.",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k0050",
-        "style": "h2",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k0051",
-            "text": "Transaction Advisory Services",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k0052",
-        "style": "normal",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k0053",
-            "text": "TAS is central to STOC's development as an integrated M&A advisory platform. The firm continues to invest in its professionals and technology, including the development of Strata, a cloud-based quality of earnings platform.",
-            "marks": []
-          }
-        ]
-      },
       {
         "_type": "block",
         "_key": "k0054",
@@ -2013,6 +1943,76 @@
             "marks": []
           }
         ]
+      },
+      {
+        "_type": "block",
+        "_key": "k004u",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k004v",
+            "text": "About STOC Advisory",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k004w",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k004x",
+            "text": "STOC Advisory is a transaction advisory firm serving private equity sponsors, independent sponsors, corporate development teams, founder-led businesses, investment banks and lenders in the middle market. The firm provides buy-side and sell-side financial due diligence, corporate development support, growth enablement, and finance and data intelligence services across the acquisition lifecycle.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k004y",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k004z",
+            "text": "Since its founding in 2020, STOC has completed more than 900 transactions representing over $7 billion in aggregate value. The firm delivers partner-led engagements through a global team of more than 40 professionals, with offices in Baltimore, Dallas, Minneapolis, Nashville and Ponte Vedra Beach.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0050",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0051",
+            "text": "Transaction Advisory Services",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0052",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0053",
+            "text": "TAS is central to STOC's development as an integrated M&A advisory platform. The firm continues to invest in its professionals and technology, including the development of Strata, a cloud-based quality of earnings platform.",
+            "marks": []
+          }
+        ]
       }
     ]
   },
@@ -2025,76 +2025,6 @@
     "isOpenApplication": false,
     "department": "Transaction Advisory Services",
     "description": [
-      {
-        "_type": "block",
-        "_key": "k0078",
-        "style": "h2",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k0079",
-            "text": "About STOC Advisory",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k007a",
-        "style": "normal",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k007b",
-            "text": "STOC Advisory is a transaction advisory firm serving private equity sponsors, independent sponsors, corporate development teams, founder-led businesses, investment banks and lenders in the middle market. The firm provides buy-side and sell-side financial due diligence, corporate development support, growth enablement, and finance and data intelligence services across the acquisition lifecycle.",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k007c",
-        "style": "normal",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k007d",
-            "text": "Since its founding in 2020, STOC has completed more than 900 transactions representing over $7 billion in aggregate value. The firm delivers partner-led engagements through a global team of more than 40 professionals, with offices in Baltimore, Dallas, Minneapolis, Nashville and Ponte Vedra Beach.",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k007e",
-        "style": "h2",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k007f",
-            "text": "Transaction Advisory Services",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k007g",
-        "style": "normal",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k007h",
-            "text": "TAS is central to STOC's development as an integrated M&A advisory platform. The firm continues to invest in its professionals and technology, including the development of Strata, a cloud-based quality of earnings platform.",
-            "marks": []
-          }
-        ]
-      },
       {
         "_type": "block",
         "_key": "k007i",
@@ -2648,6 +2578,76 @@
             "marks": []
           }
         ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0078",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0079",
+            "text": "About STOC Advisory",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k007a",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k007b",
+            "text": "STOC Advisory is a transaction advisory firm serving private equity sponsors, independent sponsors, corporate development teams, founder-led businesses, investment banks and lenders in the middle market. The firm provides buy-side and sell-side financial due diligence, corporate development support, growth enablement, and finance and data intelligence services across the acquisition lifecycle.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k007c",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k007d",
+            "text": "Since its founding in 2020, STOC has completed more than 900 transactions representing over $7 billion in aggregate value. The firm delivers partner-led engagements through a global team of more than 40 professionals, with offices in Baltimore, Dallas, Minneapolis, Nashville and Ponte Vedra Beach.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k007e",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k007f",
+            "text": "Transaction Advisory Services",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k007g",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k007h",
+            "text": "TAS is central to STOC's development as an integrated M&A advisory platform. The firm continues to invest in its professionals and technology, including the development of Strata, a cloud-based quality of earnings platform.",
+            "marks": []
+          }
+        ]
       }
     ]
   },
@@ -2660,76 +2660,6 @@
     "isOpenApplication": false,
     "department": "Transaction Advisory Services",
     "description": [
-      {
-        "_type": "block",
-        "_key": "k009i",
-        "style": "h2",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k009j",
-            "text": "About STOC Advisory",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k009k",
-        "style": "normal",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k009l",
-            "text": "STOC Advisory is a transaction advisory firm serving private equity sponsors, independent sponsors, corporate development teams, founder-led businesses, investment banks and lenders in the middle market. The firm provides buy-side and sell-side financial due diligence, corporate development support, growth enablement, and finance and data intelligence services across the acquisition lifecycle.",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k009m",
-        "style": "normal",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k009n",
-            "text": "Since its founding in 2020, STOC has completed more than 900 transactions representing over $7 billion in aggregate value. The firm delivers partner-led engagements through a global team of more than 40 professionals, with offices in Baltimore, Dallas, Minneapolis, Nashville and Ponte Vedra Beach.",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k009o",
-        "style": "h2",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k009p",
-            "text": "Transaction Advisory Services",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k009q",
-        "style": "normal",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k009r",
-            "text": "TAS is central to STOC's development as an integrated M&A advisory platform. The firm continues to invest in its professionals and technology, including the development of Strata, a cloud-based quality of earnings platform.",
-            "marks": []
-          }
-        ]
-      },
       {
         "_type": "block",
         "_key": "k009s",
@@ -3251,6 +3181,76 @@
             "marks": []
           }
         ]
+      },
+      {
+        "_type": "block",
+        "_key": "k009i",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k009j",
+            "text": "About STOC Advisory",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k009k",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k009l",
+            "text": "STOC Advisory is a transaction advisory firm serving private equity sponsors, independent sponsors, corporate development teams, founder-led businesses, investment banks and lenders in the middle market. The firm provides buy-side and sell-side financial due diligence, corporate development support, growth enablement, and finance and data intelligence services across the acquisition lifecycle.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k009m",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k009n",
+            "text": "Since its founding in 2020, STOC has completed more than 900 transactions representing over $7 billion in aggregate value. The firm delivers partner-led engagements through a global team of more than 40 professionals, with offices in Baltimore, Dallas, Minneapolis, Nashville and Ponte Vedra Beach.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k009o",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k009p",
+            "text": "Transaction Advisory Services",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k009q",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k009r",
+            "text": "TAS is central to STOC's development as an integrated M&A advisory platform. The firm continues to invest in its professionals and technology, including the development of Strata, a cloud-based quality of earnings platform.",
+            "marks": []
+          }
+        ]
       }
     ]
   },
@@ -3263,76 +3263,6 @@
     "officeId": null,
     "department": "Transaction Advisory Services",
     "description": [
-      {
-        "_type": "block",
-        "_key": "k00bo",
-        "style": "h2",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k00bp",
-            "text": "About STOC Advisory",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k00bq",
-        "style": "normal",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k00br",
-            "text": "STOC Advisory is a transaction advisory firm serving private equity sponsors, independent sponsors, corporate development teams, founder-led businesses, investment banks and lenders in the middle market. The firm provides buy-side and sell-side financial due diligence, corporate development support, growth enablement, and finance and data intelligence services across the acquisition lifecycle.",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k00bs",
-        "style": "normal",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k00bt",
-            "text": "Since its founding in 2020, STOC has completed more than 900 transactions representing over $7 billion in aggregate value. The firm delivers partner-led engagements through a global team of more than 40 professionals, with offices in Baltimore, Dallas, Minneapolis, Nashville and Ponte Vedra Beach.",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k00bu",
-        "style": "h2",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k00bv",
-            "text": "Transaction Advisory Services",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k00bw",
-        "style": "normal",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k00bx",
-            "text": "TAS is central to STOC's development as an integrated M&A advisory platform. The firm continues to invest in its professionals and technology, including the development of Strata, a cloud-based quality of earnings platform.",
-            "marks": []
-          }
-        ]
-      },
       {
         "_type": "block",
         "_key": "k00by",
@@ -3767,6 +3697,76 @@
             "_type": "span",
             "_key": "k00dj",
             "text": "STOC Advisory is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to any characteristic protected by applicable law.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00bo",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00bp",
+            "text": "About STOC Advisory",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00bq",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00br",
+            "text": "STOC Advisory is a transaction advisory firm serving private equity sponsors, independent sponsors, corporate development teams, founder-led businesses, investment banks and lenders in the middle market. The firm provides buy-side and sell-side financial due diligence, corporate development support, growth enablement, and finance and data intelligence services across the acquisition lifecycle.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00bs",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00bt",
+            "text": "Since its founding in 2020, STOC has completed more than 900 transactions representing over $7 billion in aggregate value. The firm delivers partner-led engagements through a global team of more than 40 professionals, with offices in Baltimore, Dallas, Minneapolis, Nashville and Ponte Vedra Beach.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00bu",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00bv",
+            "text": "Transaction Advisory Services",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00bw",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00bx",
+            "text": "TAS is central to STOC's development as an integrated M&A advisory platform. The firm continues to invest in its professionals and technology, including the development of Strata, a cloud-based quality of earnings platform.",
             "marks": []
           }
         ]
