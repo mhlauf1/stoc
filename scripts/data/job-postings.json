@@ -1,0 +1,3776 @@
+[
+  {
+    "id": "job-tas-director-dallas",
+    "slug": "transaction-advisory-director-dallas",
+    "title": "Director",
+    "displayOrder": 1,
+    "officeId": "office-dallas-tx",
+    "isOpenApplication": false,
+    "department": "Transaction Advisory Services",
+    "description": [
+      {
+        "_type": "block",
+        "_key": "k0000",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0001",
+            "text": "About STOC Advisory",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0002",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0003",
+            "text": "STOC Advisory is a transaction advisory firm serving private equity sponsors, independent sponsors, corporate development teams, founder-led businesses, investment banks and lenders in the middle market. The firm provides buy-side and sell-side financial due diligence, corporate development support, growth enablement, and finance and data intelligence services across the acquisition lifecycle.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0004",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0005",
+            "text": "Since its founding in 2020, STOC has completed more than 900 transactions representing over $7 billion in aggregate value. The firm delivers partner-led engagements through a global team of more than 40 professionals, with offices in Baltimore, Dallas, Minneapolis, Nashville and Ponte Vedra Beach.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0006",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0007",
+            "text": "Transaction Advisory Services",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0008",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0009",
+            "text": "TAS is central to STOC's development as an integrated M&A advisory platform. The firm continues to invest in its professionals and technology, including the development of Strata, a cloud-based quality of earnings platform.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k000a",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k000b",
+            "text": "Position Summary",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k000c",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k000d",
+            "text": "The Director is a senior leader of STOC's TAS practice, accountable for client relationships, revenue origination, engagement quality and talent. The Director oversees buy-side and sell-side financial due diligence for sponsor-backed and founder-owned businesses and corporate development teams, including platform acquisitions, add-ons and carve-outs, with emphasis on healthcare services, business and consumer services, and industrial services. The Director serves as senior advisor on critical deal issues and partners with firm leadership to expand the practice.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k000e",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k000f",
+            "text": "Key Responsibilities",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k000g",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k000h",
+            "text": "Originate business and grow repeat and referral relationships with private equity sponsors, independent sponsors, investment banks, lenders and founders.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k000i",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k000j",
+            "text": "Develop a defined sector, geographic or client segment and expand STOC's market presence within it.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k000k",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k000l",
+            "text": "Oversee and manage senior client relationships and introduce clients to STOC's broader transaction, growth, finance and data capabilities.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k000m",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k000n",
+            "text": "Lead pitches and proposals, including scope, fee and staffing.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k000o",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k000p",
+            "text": "Oversee a portfolio of buy-side and sell-side financial due diligence engagements, including scope, staffing, budgets, economics and risk.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k000q",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k000r",
+            "text": "Provide technical oversight of quality of earnings, normalized EBITDA, proof of cash, net working capital, net debt and complex accounting matters.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k000s",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k000t",
+            "text": "Maintain engagement quality and risk standards, including engagement acceptance, conflict review, issue escalation and approval of final deliverables.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k000u",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k000v",
+            "text": "Coordinate diligence findings with tax, legal and other transaction advisors.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k000w",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k000x",
+            "text": "Advise investment committees, deal teams and management on the implications of diligence findings for valuation, transaction structure, purchase agreement protections and negotiation, in coordination with counsel.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k000y",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k000z",
+            "text": "Lead executive-level discussions with target management and clients on sensitive findings.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0010",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0011",
+            "text": "Set practice strategy with firm leadership, including annual planning and growth objectives.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0012",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0013",
+            "text": "Develop Managers and Senior Managers, oversee team performance, lead learning initiatives and recruit talent.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0014",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0015",
+            "text": "Advance thought leadership, methodology and technology, including Strata.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0016",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0017",
+            "text": "Qualifications",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0018",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0019",
+            "text": "Bachelor's degree in accounting, finance or a related field; CPA strongly preferred.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k001a",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k001b",
+            "text": "Typically 10 to 15 years of relevant experience, preferably at a Big Four, national accounting or specialized transaction advisory firm.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k001c",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k001d",
+            "text": "Substantial experience leading multiple concurrent financial due diligence engagements, including scope, staffing, budgets and final deliverables.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k001e",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k001f",
+            "text": "Strong knowledge of US generally accepted accounting principles (GAAP), integrated financial statements and financial due diligence.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k001g",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k001h",
+            "text": "Experience leading and developing Managers and Senior Managers.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k001i",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k001j",
+            "text": "Demonstrated success developing senior client relationships and originating or expanding business; established middle-market network preferred.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k001k",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k001l",
+            "text": "Executive presence, commercial judgment and the ability to communicate critical issues concisely to executives, boards and investment committees.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k001m",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k001n",
+            "text": "Professional Development",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k001o",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k001p",
+            "text": "STOC's professionals work in small engagement teams with direct access to partners and clients. Responsibility expands with demonstrated capability to include client relationships, business development and the training of colleagues, often earlier than at a larger firm.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k001q",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k001r",
+            "text": "Benefits",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k001s",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k001t",
+            "text": "Performance-based bonus",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k001u",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k001v",
+            "text": "Medical and dental insurance",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k001w",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k001x",
+            "text": "401(k) plan",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k001y",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k001z",
+            "text": "Paid time off: 15 days annually for less than two years of service, 20 days for two to five years and 24 days for more than five years",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0020",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0021",
+            "text": "Seven paid holidays",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0022",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0023",
+            "text": "Location and Work Arrangement",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0024",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0025",
+            "text": "Dallas office: 3626 N Hall Street, Suite 803, Dallas, TX 75219",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0026",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0027",
+            "text": "Work arrangement: Office-based with hybrid flexibility. Regular in-office attendance is expected.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0028",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0029",
+            "text": "Travel: Periodic travel for client meetings, management presentations, business development and firm activities.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k002a",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k002b",
+            "text": "Work Authorization",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k002c",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k002d",
+            "text": "Candidates must be legally authorized to work in the United States. STOC is unable to provide current or future employment visa sponsorship for this position.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k002e",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k002f",
+            "text": "STOC Advisory is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to any characteristic protected by applicable law.",
+            "marks": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "job-tas-senior-manager-dallas",
+    "slug": "transaction-advisory-senior-manager-dallas",
+    "title": "Senior Manager",
+    "displayOrder": 2,
+    "officeId": "office-dallas-tx",
+    "isOpenApplication": false,
+    "department": "Transaction Advisory Services",
+    "description": [
+      {
+        "_type": "block",
+        "_key": "k002g",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k002h",
+            "text": "About STOC Advisory",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k002i",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k002j",
+            "text": "STOC Advisory is a transaction advisory firm serving private equity sponsors, independent sponsors, corporate development teams, founder-led businesses, investment banks and lenders in the middle market. The firm provides buy-side and sell-side financial due diligence, corporate development support, growth enablement, and finance and data intelligence services across the acquisition lifecycle.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k002k",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k002l",
+            "text": "Since its founding in 2020, STOC has completed more than 900 transactions representing over $7 billion in aggregate value. The firm delivers partner-led engagements through a global team of more than 40 professionals, with offices in Baltimore, Dallas, Minneapolis, Nashville and Ponte Vedra Beach.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k002m",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k002n",
+            "text": "Transaction Advisory Services",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k002o",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k002p",
+            "text": "TAS is central to STOC's development as an integrated M&A advisory platform. The firm continues to invest in its professionals and technology, including the development of Strata, a cloud-based quality of earnings platform.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k002q",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k002r",
+            "text": "Position Summary",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k002s",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k002t",
+            "text": "The Senior Manager leads a portfolio of complex engagements and serves as a trusted advisor to clients. The role is responsible for report quality, client expansion, origination and the development of Managers, and is a direct path to Director. Engagements serve sponsor-backed and founder-owned businesses and corporate development teams, including platform acquisitions, add-ons and carve-outs, with emphasis on healthcare services, business and consumer services, and industrial services.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k002u",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k002v",
+            "text": "Key Responsibilities",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k002w",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k002x",
+            "text": "Oversee multiple concurrent engagements and teams, including scope, staffing, budgets, economics, quality and risk.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k002y",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k002z",
+            "text": "Provide technical oversight of reports and databooks and resolve complex accounting matters.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0030",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0031",
+            "text": "Maintain engagement quality and risk standards, including issue escalation and review of final deliverables.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0032",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0033",
+            "text": "Advise deal teams on the implications of diligence findings for valuation, deal structure, working capital pegs and debt-like items.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0034",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0035",
+            "text": "Advise on purchase agreement provisions and purchase price adjustments, coordinating with counsel.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0036",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0037",
+            "text": "Coordinate diligence findings with tax, legal and other transaction advisors.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0038",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0039",
+            "text": "Oversee and manage key client relationships and expand them across the firm's service lines.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k003a",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k003b",
+            "text": "Originate engagements through referral relationships, proposals and pitches.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k003c",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k003d",
+            "text": "Represent STOC at industry events and with prospective clients.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k003e",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k003f",
+            "text": "Develop Managers and junior staff, oversee team performance and lead training programs.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k003g",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k003h",
+            "text": "Contribute to practice priorities, process improvement and the development of Strata.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k003i",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k003j",
+            "text": "Qualifications",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k003k",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k003l",
+            "text": "Bachelor's degree in accounting, finance or a related field; CPA strongly preferred.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k003m",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k003n",
+            "text": "Typically eight or more years of relevant experience, preferably at a Big Four, national accounting or specialized transaction advisory firm.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k003o",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k003p",
+            "text": "Strong knowledge of US generally accepted accounting principles (GAAP), integrated financial statements and financial due diligence.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k003q",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k003r",
+            "text": "Experience managing complex engagements, senior client relationships and teams.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k003s",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k003t",
+            "text": "Record of contribution to business development.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k003u",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k003v",
+            "text": "Advanced Microsoft Excel and financial analysis skills; familiarity with data analytics and AI tools.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k003w",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k003x",
+            "text": "Strong written and verbal communication skills, including the ability to present critical issues concisely.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k003y",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k003z",
+            "text": "Experience in healthcare, business and consumer services, or industrial services preferred.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0040",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0041",
+            "text": "Professional Development",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0042",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0043",
+            "text": "STOC's professionals work in small engagement teams with direct access to partners and clients. Responsibility expands with demonstrated capability to include client relationships, business development and the training of colleagues, often earlier than at a larger firm.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0044",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0045",
+            "text": "Benefits",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0046",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0047",
+            "text": "Performance-based bonus",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0048",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0049",
+            "text": "Medical and dental insurance",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k004a",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k004b",
+            "text": "401(k) plan",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k004c",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k004d",
+            "text": "Paid time off: 15 days annually for less than two years of service, 20 days for two to five years and 24 days for more than five years",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k004e",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k004f",
+            "text": "Seven paid holidays",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k004g",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k004h",
+            "text": "Location and Work Arrangement",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k004i",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k004j",
+            "text": "Dallas office: 3626 N Hall Street, Suite 803, Dallas, TX 75219",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k004k",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k004l",
+            "text": "Work arrangement: Office-based with hybrid flexibility. Regular in-office attendance is expected.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k004m",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k004n",
+            "text": "Travel: Periodic travel for client meetings, management presentations, business development and firm activities.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k004o",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k004p",
+            "text": "Work Authorization",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k004q",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k004r",
+            "text": "Candidates must be legally authorized to work in the United States. STOC is unable to provide current or future employment visa sponsorship for this position.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k004s",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k004t",
+            "text": "STOC Advisory is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to any characteristic protected by applicable law.",
+            "marks": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "job-tas-senior-manager-minneapolis",
+    "slug": "transaction-advisory-senior-manager-minneapolis",
+    "title": "Senior Manager",
+    "displayOrder": 3,
+    "officeId": "office-minneapolis-mn",
+    "isOpenApplication": false,
+    "department": "Transaction Advisory Services",
+    "description": [
+      {
+        "_type": "block",
+        "_key": "k004u",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k004v",
+            "text": "About STOC Advisory",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k004w",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k004x",
+            "text": "STOC Advisory is a transaction advisory firm serving private equity sponsors, independent sponsors, corporate development teams, founder-led businesses, investment banks and lenders in the middle market. The firm provides buy-side and sell-side financial due diligence, corporate development support, growth enablement, and finance and data intelligence services across the acquisition lifecycle.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k004y",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k004z",
+            "text": "Since its founding in 2020, STOC has completed more than 900 transactions representing over $7 billion in aggregate value. The firm delivers partner-led engagements through a global team of more than 40 professionals, with offices in Baltimore, Dallas, Minneapolis, Nashville and Ponte Vedra Beach.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0050",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0051",
+            "text": "Transaction Advisory Services",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0052",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0053",
+            "text": "TAS is central to STOC's development as an integrated M&A advisory platform. The firm continues to invest in its professionals and technology, including the development of Strata, a cloud-based quality of earnings platform.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0054",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0055",
+            "text": "Position Summary",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0056",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0057",
+            "text": "The Senior Manager leads a portfolio of complex engagements and serves as a trusted advisor to clients. The role is responsible for report quality, client expansion, origination and the development of Managers, and is a direct path to Director. Engagements serve sponsor-backed and founder-owned businesses and corporate development teams, including platform acquisitions, add-ons and carve-outs, with emphasis on healthcare services, business and consumer services, and industrial services.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0058",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0059",
+            "text": "Key Responsibilities",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k005a",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k005b",
+            "text": "Oversee multiple concurrent engagements and teams, including scope, staffing, budgets, economics, quality and risk.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k005c",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k005d",
+            "text": "Provide technical oversight of reports and databooks and resolve complex accounting matters.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k005e",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k005f",
+            "text": "Maintain engagement quality and risk standards, including issue escalation and review of final deliverables.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k005g",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k005h",
+            "text": "Advise deal teams on the implications of diligence findings for valuation, deal structure, working capital pegs and debt-like items.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k005i",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k005j",
+            "text": "Advise on purchase agreement provisions and purchase price adjustments, coordinating with counsel.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k005k",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k005l",
+            "text": "Coordinate diligence findings with tax, legal and other transaction advisors.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k005m",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k005n",
+            "text": "Oversee and manage key client relationships and expand them across the firm's service lines.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k005o",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k005p",
+            "text": "Originate engagements through referral relationships, proposals and pitches.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k005q",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k005r",
+            "text": "Represent STOC at industry events and with prospective clients.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k005s",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k005t",
+            "text": "Develop Managers and junior staff, oversee team performance and lead training programs.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k005u",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k005v",
+            "text": "Contribute to practice priorities, process improvement and the development of Strata.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k005w",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k005x",
+            "text": "Qualifications",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k005y",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k005z",
+            "text": "Bachelor's degree in accounting, finance or a related field; CPA strongly preferred.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0060",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0061",
+            "text": "Typically eight or more years of relevant experience, preferably at a Big Four, national accounting or specialized transaction advisory firm.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0062",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0063",
+            "text": "Strong knowledge of US generally accepted accounting principles (GAAP), integrated financial statements and financial due diligence.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0064",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0065",
+            "text": "Experience managing complex engagements, senior client relationships and teams.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0066",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0067",
+            "text": "Record of contribution to business development.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0068",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0069",
+            "text": "Advanced Microsoft Excel and financial analysis skills; familiarity with data analytics and AI tools.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k006a",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k006b",
+            "text": "Strong written and verbal communication skills, including the ability to present critical issues concisely.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k006c",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k006d",
+            "text": "Experience in healthcare, business and consumer services, or industrial services preferred.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k006e",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k006f",
+            "text": "Professional Development",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k006g",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k006h",
+            "text": "STOC's professionals work in small engagement teams with direct access to partners and clients. Responsibility expands with demonstrated capability to include client relationships, business development and the training of colleagues, often earlier than at a larger firm.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k006i",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k006j",
+            "text": "Benefits",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k006k",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k006l",
+            "text": "Performance-based bonus",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k006m",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k006n",
+            "text": "Medical and dental insurance",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k006o",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k006p",
+            "text": "401(k) plan",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k006q",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k006r",
+            "text": "Paid time off: 15 days annually for less than two years of service, 20 days for two to five years and 24 days for more than five years",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k006s",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k006t",
+            "text": "Seven paid holidays",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k006u",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k006v",
+            "text": "Location and Work Arrangement",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k006w",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k006x",
+            "text": "Minneapolis office: 7400 Metro Blvd., Suite 450, Edina, MN 55439",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k006y",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k006z",
+            "text": "Work arrangement: Office-based with hybrid flexibility. Regular in-office attendance is expected.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0070",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0071",
+            "text": "Travel: Periodic travel for client meetings, management presentations, business development and firm activities.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0072",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0073",
+            "text": "Work Authorization",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0074",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0075",
+            "text": "Candidates must be legally authorized to work in the United States. STOC is unable to provide current or future employment visa sponsorship for this position.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0076",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0077",
+            "text": "STOC Advisory is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to any characteristic protected by applicable law.",
+            "marks": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "job-tas-manager-minneapolis",
+    "slug": "transaction-advisory-manager-minneapolis",
+    "title": "Manager",
+    "displayOrder": 4,
+    "officeId": "office-minneapolis-mn",
+    "isOpenApplication": false,
+    "department": "Transaction Advisory Services",
+    "description": [
+      {
+        "_type": "block",
+        "_key": "k0078",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0079",
+            "text": "About STOC Advisory",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k007a",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k007b",
+            "text": "STOC Advisory is a transaction advisory firm serving private equity sponsors, independent sponsors, corporate development teams, founder-led businesses, investment banks and lenders in the middle market. The firm provides buy-side and sell-side financial due diligence, corporate development support, growth enablement, and finance and data intelligence services across the acquisition lifecycle.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k007c",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k007d",
+            "text": "Since its founding in 2020, STOC has completed more than 900 transactions representing over $7 billion in aggregate value. The firm delivers partner-led engagements through a global team of more than 40 professionals, with offices in Baltimore, Dallas, Minneapolis, Nashville and Ponte Vedra Beach.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k007e",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k007f",
+            "text": "Transaction Advisory Services",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k007g",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k007h",
+            "text": "TAS is central to STOC's development as an integrated M&A advisory platform. The firm continues to invest in its professionals and technology, including the development of Strata, a cloud-based quality of earnings platform.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k007i",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k007j",
+            "text": "Position Summary",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k007k",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k007l",
+            "text": "The Manager runs financial due diligence engagements from scoping through final reporting. The role remains close to the analysis while serving as the primary day-to-day client contact, developing the team and contributing to new business. Engagements serve sponsor-backed and founder-owned businesses and corporate development teams, including platform acquisitions, add-ons and carve-outs, with emphasis on healthcare services, business and consumer services, and industrial services.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k007m",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k007n",
+            "text": "Key Responsibilities",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k007o",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k007p",
+            "text": "Scope and oversee buy-side and sell-side engagements, including timeline, staffing, budget and deliverables.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k007q",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k007r",
+            "text": "Lead and review quality of earnings, normalized EBITDA, net working capital, net debt and proof of cash analyses.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k007s",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k007t",
+            "text": "Challenge management assumptions and identify key value drivers, risks and deal considerations.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k007u",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k007v",
+            "text": "Lead management interviews and resolve complex accounting and diligence questions.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k007w",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k007x",
+            "text": "Coordinate diligence findings with tax, legal and other advisors, and escalate engagement risks early.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k007y",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k007z",
+            "text": "Own the draft report and present findings and their transaction implications to clients.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0080",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0081",
+            "text": "Manage client relationships as the day-to-day contact for sponsors, management teams, lenders and other advisors.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0082",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0083",
+            "text": "Maintain client relationships beyond close and identify needs across the firm's service lines.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0084",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0085",
+            "text": "Oversee, train and provide timely feedback to Associates and Senior Associates.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0086",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0087",
+            "text": "Develop referral relationships, prepare proposals and participate in pitches.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0088",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0089",
+            "text": "Improve methodology, templates and the use of technology across the practice.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k008a",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k008b",
+            "text": "Qualifications",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k008c",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k008d",
+            "text": "Bachelor's degree in accounting, finance or a related field; CPA preferred.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k008e",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k008f",
+            "text": "Typically five or more years of relevant experience, including financial due diligence and engagement management, preferably at a Big Four, national accounting or specialized transaction advisory firm.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k008g",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k008h",
+            "text": "Strong knowledge of US generally accepted accounting principles (GAAP), integrated financial statements and financial due diligence.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k008i",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k008j",
+            "text": "Experience reviewing analytical work and supervising staff.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k008k",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k008l",
+            "text": "Advanced Microsoft Excel and financial analysis skills; familiarity with data analytics and AI tools.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k008m",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k008n",
+            "text": "Strong written and verbal communication skills, including the ability to present critical issues concisely.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k008o",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k008p",
+            "text": "Experience in healthcare, business and consumer services, or industrial services preferred.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k008q",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k008r",
+            "text": "Professional Development",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k008s",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k008t",
+            "text": "STOC's professionals work in small engagement teams with direct access to partners and clients. Responsibility expands with demonstrated capability to include client relationships, business development and the training of colleagues, often earlier than at a larger firm.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k008u",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k008v",
+            "text": "Benefits",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k008w",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k008x",
+            "text": "Performance-based bonus",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k008y",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k008z",
+            "text": "Medical and dental insurance",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0090",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0091",
+            "text": "401(k) plan",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0092",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0093",
+            "text": "Paid time off: 15 days annually for less than two years of service, 20 days for two to five years and 24 days for more than five years",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0094",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0095",
+            "text": "Seven paid holidays",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0096",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0097",
+            "text": "Location and Work Arrangement",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0098",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0099",
+            "text": "Minneapolis office: 7400 Metro Blvd., Suite 450, Edina, MN 55439",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k009a",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k009b",
+            "text": "Work arrangement: Office-based with hybrid flexibility. Regular in-office attendance is expected.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k009c",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k009d",
+            "text": "Work Authorization",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k009e",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k009f",
+            "text": "Candidates must be legally authorized to work in the United States. STOC is unable to provide current or future employment visa sponsorship for this position.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k009g",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k009h",
+            "text": "STOC Advisory is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to any characteristic protected by applicable law.",
+            "marks": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "job-tas-senior-associate-baltimore",
+    "slug": "transaction-advisory-senior-associate-baltimore",
+    "title": "Senior Associate",
+    "displayOrder": 5,
+    "officeId": "office-baltimore-md",
+    "isOpenApplication": false,
+    "department": "Transaction Advisory Services",
+    "description": [
+      {
+        "_type": "block",
+        "_key": "k009i",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k009j",
+            "text": "About STOC Advisory",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k009k",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k009l",
+            "text": "STOC Advisory is a transaction advisory firm serving private equity sponsors, independent sponsors, corporate development teams, founder-led businesses, investment banks and lenders in the middle market. The firm provides buy-side and sell-side financial due diligence, corporate development support, growth enablement, and finance and data intelligence services across the acquisition lifecycle.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k009m",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k009n",
+            "text": "Since its founding in 2020, STOC has completed more than 900 transactions representing over $7 billion in aggregate value. The firm delivers partner-led engagements through a global team of more than 40 professionals, with offices in Baltimore, Dallas, Minneapolis, Nashville and Ponte Vedra Beach.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k009o",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k009p",
+            "text": "Transaction Advisory Services",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k009q",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k009r",
+            "text": "TAS is central to STOC's development as an integrated M&A advisory platform. The firm continues to invest in its professionals and technology, including the development of Strata, a cloud-based quality of earnings platform.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k009s",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k009t",
+            "text": "Position Summary",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k009u",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k009v",
+            "text": "The Senior Associate owns core workstreams on buy-side and sell-side financial due diligence engagements, from data request through final report. The role combines hands-on analysis with direct client and management interaction, review of junior work and early participation in business development. Engagements serve sponsor-backed and founder-owned businesses and corporate development teams, including platform acquisitions, add-ons and carve-outs, with emphasis on healthcare services, business and consumer services, and industrial services.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k009w",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k009x",
+            "text": "Key Responsibilities",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k009y",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k009z",
+            "text": "Lead analyses of quality of earnings, normalized EBITDA, net working capital, net debt and cash flow.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00a0",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00a1",
+            "text": "Build and maintain databooks that reconcile target data to financial statements and support every reported finding.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00a2",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00a3",
+            "text": "Perform proof of cash, cash-to-accrual, revenue and margin analyses and pro forma adjustments.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00a4",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00a5",
+            "text": "Identify issues affecting valuation, purchase price and deal structure, and escalate them early.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00a6",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00a7",
+            "text": "Research technical accounting matters, the target company and its industry.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00a8",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00a9",
+            "text": "Oversee information requests and participate in and increasingly lead management interviews.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00aa",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00ab",
+            "text": "Draft report sections that explain trends, adjustments and risks clearly and concisely.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00ac",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00ad",
+            "text": "Evaluate employment agreements and facility and equipment leases for their effect on free cash flow.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00ae",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00af",
+            "text": "Oversee the workstreams of junior team members, review their work and coach them.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00ag",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00ah",
+            "text": "Support business development through research, proposal preparation and networking.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00ai",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00aj",
+            "text": "Qualifications",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00ak",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00al",
+            "text": "Bachelor's degree in accounting, finance, economics or a related field; CPA or CFA preferred.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00am",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00an",
+            "text": "Typically three or more years of relevant experience in accounting, M&A or professional services consulting; financial due diligence experience strongly preferred.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00ao",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00ap",
+            "text": "Strong knowledge of US generally accepted accounting principles (GAAP), integrated financial statements and financial due diligence.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00aq",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00ar",
+            "text": "Advanced Microsoft Excel and financial analysis skills; familiarity with data analytics and AI tools.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00as",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00at",
+            "text": "Strong written and verbal communication skills, including the ability to present critical issues concisely.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00au",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00av",
+            "text": "Experience in healthcare, business and consumer services, or industrial services preferred.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00aw",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00ax",
+            "text": "Professional Development",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00ay",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00az",
+            "text": "STOC's professionals work in small engagement teams with direct access to partners and clients. Responsibility expands with demonstrated capability to include client relationships, business development and the training of colleagues, often earlier than at a larger firm.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00b0",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00b1",
+            "text": "Benefits",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00b2",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00b3",
+            "text": "Performance-based bonus",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00b4",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00b5",
+            "text": "Medical and dental insurance",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00b6",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00b7",
+            "text": "401(k) plan",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00b8",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00b9",
+            "text": "Paid time off: 15 days annually for less than two years of service, 20 days for two to five years and 24 days for more than five years",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00ba",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00bb",
+            "text": "Seven paid holidays",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00bc",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00bd",
+            "text": "Location and Work Arrangement",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00be",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00bf",
+            "text": "Baltimore office: 600 Baltimore Ave., Suite 205, Towson, MD 21204",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00bg",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00bh",
+            "text": "Work arrangement: Hybrid, with three to four days per week in the office.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00bi",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00bj",
+            "text": "Work Authorization",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00bk",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00bl",
+            "text": "Candidates must be legally authorized to work in the United States. STOC is unable to provide current or future employment visa sponsorship for this position.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00bm",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00bn",
+            "text": "STOC Advisory is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to any characteristic protected by applicable law.",
+            "marks": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "job-tas-open-application",
+    "slug": "transaction-advisory-open-application",
+    "title": "Open Application",
+    "isOpenApplication": true,
+    "displayOrder": 6,
+    "officeId": null,
+    "department": "Transaction Advisory Services",
+    "description": [
+      {
+        "_type": "block",
+        "_key": "k00bo",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00bp",
+            "text": "About STOC Advisory",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00bq",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00br",
+            "text": "STOC Advisory is a transaction advisory firm serving private equity sponsors, independent sponsors, corporate development teams, founder-led businesses, investment banks and lenders in the middle market. The firm provides buy-side and sell-side financial due diligence, corporate development support, growth enablement, and finance and data intelligence services across the acquisition lifecycle.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00bs",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00bt",
+            "text": "Since its founding in 2020, STOC has completed more than 900 transactions representing over $7 billion in aggregate value. The firm delivers partner-led engagements through a global team of more than 40 professionals, with offices in Baltimore, Dallas, Minneapolis, Nashville and Ponte Vedra Beach.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00bu",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00bv",
+            "text": "Transaction Advisory Services",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00bw",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00bx",
+            "text": "TAS is central to STOC's development as an integrated M&A advisory platform. The firm continues to invest in its professionals and technology, including the development of Strata, a cloud-based quality of earnings platform.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00by",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00bz",
+            "text": "About This Posting",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00c0",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00c1",
+            "text": "STOC is always looking for experienced transaction advisory professionals. This is a standing posting for candidates from Senior Associate through Director who do not see a current opening that matches their level or office. Applications are reviewed on a rolling basis and matched to roles as they open across our five offices.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00c2",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00c3",
+            "text": "Tell us in your application which office and level fit you. If a current opening matches, we will route you to it directly.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00c4",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00c5",
+            "text": "Who We Look For",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00c6",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00c7",
+            "text": "Hands-on financial due diligence experience on buy-side or sell-side engagements, with ownership of quality of earnings, normalized EBITDA, net working capital, net debt and cash flow analyses appropriate to your level.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00c8",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00c9",
+            "text": "Experience at a Big Four, national accounting or specialized transaction advisory firm, or equivalent in-house corporate development or private equity work.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00ca",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00cb",
+            "text": "Strong knowledge of US GAAP and integrated financial statements, and the ability to challenge management information and reconcile target data to source.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00cc",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00cd",
+            "text": "Clear, concise written and verbal communication, including presenting critical issues to deal teams and clients.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00ce",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00cf",
+            "text": "Advanced Microsoft Excel and financial analysis skills; comfort with data analytics and AI tools.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00cg",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00ch",
+            "text": "For Manager level and above: experience running engagements, managing client relationships and developing junior staff; for Senior Manager and Director: a record of origination and practice building.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00ci",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00cj",
+            "text": "Experience in healthcare services, business and consumer services, or industrial services preferred.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00ck",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00cl",
+            "text": "Bachelor's degree in accounting, finance or a related field; CPA preferred.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00cm",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00cn",
+            "text": "What the Roles Involve",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00co",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00cp",
+            "text": "Depending on level, STOC professionals own workstreams or run engagements end to end: scoping, data requests, databooks and analysis, management interviews, report writing and client presentation. Engagements serve sponsor-backed and founder-owned businesses and corporate development teams, including platform acquisitions, add-ons and carve-outs. Senior roles add client relationship ownership, origination and the development of the team.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00cq",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00cr",
+            "text": "Professional Development",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00cs",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00ct",
+            "text": "STOC's professionals work in small engagement teams with direct access to partners and clients. Responsibility expands with demonstrated capability to include client relationships, business development and the training of colleagues, often earlier than at a larger firm.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00cu",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00cv",
+            "text": "Benefits",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00cw",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00cx",
+            "text": "Performance-based bonus",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00cy",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00cz",
+            "text": "Medical and dental insurance",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00d0",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00d1",
+            "text": "401(k) plan",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00d2",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00d3",
+            "text": "Paid time off: 15 days annually for less than two years of service, 20 days for two to five years and 24 days for more than five years",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00d4",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00d5",
+            "text": "Seven paid holidays",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00d6",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00d7",
+            "text": "Location and Work Arrangement",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00d8",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00d9",
+            "text": "Offices: Baltimore, MD; Dallas, TX; Minneapolis, MN; Nashville, TN; Ponte Vedra Beach, FL",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00da",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00db",
+            "text": "Work arrangement: Office-based with hybrid flexibility. Regular in-office attendance is expected.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00dc",
+        "style": "normal",
+        "listItem": "bullet",
+        "level": 1,
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00dd",
+            "text": "Travel: Periodic travel for client meetings, management presentations, business development and firm activities.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00de",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00df",
+            "text": "Work Authorization",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00dg",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00dh",
+            "text": "Candidates must be legally authorized to work in the United States. STOC is unable to provide current or future employment visa sponsorship for these positions.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k00di",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k00dj",
+            "text": "STOC Advisory is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to any characteristic protected by applicable law.",
+            "marks": []
+          }
+        ]
+      }
+    ]
+  }
+]

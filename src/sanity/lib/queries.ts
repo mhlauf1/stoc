@@ -79,17 +79,37 @@ export const PRESS_RELEASE_SLUGS_QUERY = defineQuery(/* groq */ `
 // ---------- Job postings ----------
 
 export const JOB_POSTINGS_QUERY = defineQuery(/* groq */ `
-  *[_type == "jobPosting" && active == true] | order(postedDate desc) {
+  *[_type == "jobPosting" && active == true]
+    | order(coalesce(displayOrder, 999) asc, postedDate desc) {
     _id,
     title,
     "slug": slug.current,
     department,
     employmentType,
     postedDate,
-    applyUrl,
-    applyEmail,
+    isOpenApplication,
+    "location": location->city
+  }
+`);
+
+export const JOB_POSTING_BY_SLUG_QUERY = defineQuery(/* groq */ `
+  *[_type == "jobPosting" && active == true && slug.current == $slug][0] {
+    _id,
+    title,
+    "slug": slug.current,
+    department,
+    employmentType,
+    postedDate,
+    isOpenApplication,
     "location": location->city,
     description
+  }
+`);
+
+export const JOB_POSTING_SLUGS_QUERY = defineQuery(/* groq */ `
+  *[_type == "jobPosting" && active == true && defined(slug.current)] {
+    "slug": slug.current,
+    postedDate
   }
 `);
 

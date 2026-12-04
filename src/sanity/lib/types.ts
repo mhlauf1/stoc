@@ -93,8 +93,10 @@ export interface JobPostingDoc {
   department?: string;
   employmentType?: string;
   postedDate?: string;
-  applyUrl?: string;
-  applyEmail?: string;
+  isOpenApplication?: boolean;
   location?: string;
+}
+
+export interface JobPostingDetailDoc extends JobPostingDoc {
   description?: unknown[]; // Portable Text blocks
 }
