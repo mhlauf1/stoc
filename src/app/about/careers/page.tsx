@@ -1,5 +1,6 @@
 import React from "react";
 import Hero from "@/components/about/careers/Hero";
+import CaptureUtm from "@/components/about/careers/CaptureUtm";
 import { sanityFetch } from "@/sanity/lib/client";
 import { JOB_POSTINGS_QUERY } from "@/sanity/lib/queries";
 import type { JobPostingDoc } from "@/sanity/lib/types";
@@ -19,6 +20,7 @@ const page = async () => {
 
   return (
     <>
+      <CaptureUtm />
       <Hero jobPostings={jobPostings} />
     </>
   );

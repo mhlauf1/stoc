@@ -2,7 +2,7 @@ import { z } from "zod";
 
 export const CONTACT_RECAPTCHA_ACTION = "contact_form";
 
-function containsControlCharacters(value: string): boolean {
+export function containsControlCharacters(value: string): boolean {
     return Array.from(value).some((character) => {
         const codePoint = character.codePointAt(0) ?? 0;
         return codePoint <= 31 || (codePoint >= 127 && codePoint <= 159);

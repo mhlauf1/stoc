@@ -23,7 +23,22 @@ export const jobPosting = defineType({
       name: "location",
       type: "reference",
       to: [{ type: "officeLocation" }],
-      description: "Office this role is based in (or closest to).",
+      description:
+        "Office this role is based in. Leave empty for the Open Application.",
+    }),
+    defineField({
+      name: "isOpenApplication",
+      title: "Open Application",
+      type: "boolean",
+      description:
+        "Evergreen listing for all offices. Its form asks applicants to pick a level and preferred office.",
+      initialValue: false,
+    }),
+    defineField({
+      name: "displayOrder",
+      title: "Display Order",
+      type: "number",
+      description: "Lower numbers show first on the Careers page.",
     }),
     defineField({
       name: "department",
@@ -49,20 +64,8 @@ export const jobPosting = defineType({
       name: "description",
       type: "array",
       of: [{ type: "block" }],
-      description: "Role summary, responsibilities, and requirements.",
-    }),
-    defineField({
-      name: "applyUrl",
-      title: "Apply URL",
-      type: "url",
-      description: "Link to an application form or posting.",
-    }),
-    defineField({
-      name: "applyEmail",
-      title: "Apply Email",
-      type: "string",
-      description: "Used if no Apply URL is provided.",
-      validation: (rule) => rule.email(),
+      description:
+        "The full job description shown on the listing page. Use H2 for section headings.",
     }),
     defineField({
       name: "postedDate",
@@ -80,17 +83,28 @@ export const jobPosting = defineType({
   ],
   orderings: [
     {
+      title: "Display Order",
+      name: "displayOrderAsc",
+      by: [{ field: "displayOrder", direction: "asc" }],
+    },
+    {
       title: "Posted Date, New → Old",
       name: "postedDateDesc",
       by: [{ field: "postedDate", direction: "desc" }],
     },
   ],
   preview: {
-    select: { title: "title", department: "department", active: "active" },
-    prepare({ title, department, active }) {
+    select: {
+      title: "title",
+      office: "location.city",
+      isOpenApplication: "isOpenApplication",
+      active: "active",
+    },
+    prepare({ title, office, isOpenApplication, active }) {
+      const where = isOpenApplication ? "All offices" : office || "No office";
       return {
         title,
-        subtitle: `${department || "—"}${active ? "" : " (inactive)"}`,
+        subtitle: `${where}${active ? "" : " (inactive)"}`,
       };
     },
   },

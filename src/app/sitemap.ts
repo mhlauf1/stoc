@@ -1,6 +1,9 @@
 import type { MetadataRoute } from "next";
 import { sanityFetch } from "@/sanity/lib/client";
-import { PRESS_RELEASE_SLUGS_QUERY } from "@/sanity/lib/queries";
+import {
+  JOB_POSTING_SLUGS_QUERY,
+  PRESS_RELEASE_SLUGS_QUERY,
+} from "@/sanity/lib/queries";
 
 const BASE_URL = "https://www.stocadvisory.com";
 
@@ -38,9 +41,14 @@ const STATIC_ROUTES = [
 ];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const releases = await sanityFetch<{ slug: string; publishDate?: string }[]>({
-    query: PRESS_RELEASE_SLUGS_QUERY,
-  });
+  const [releases, jobPostings] = await Promise.all([
+    sanityFetch<{ slug: string; publishDate?: string }[]>({
+      query: PRESS_RELEASE_SLUGS_QUERY,
+    }),
+    sanityFetch<{ slug: string; postedDate?: string }[]>({
+      query: JOB_POSTING_SLUGS_QUERY,
+    }),
+  ]);
 
   return [
     ...STATIC_ROUTES.map((route) => ({
@@ -49,6 +57,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...releases.map(({ slug, publishDate }) => ({
       url: `${BASE_URL}/insights/news/${slug}`,
       lastModified: publishDate,
+    })),
+    ...jobPostings.map(({ slug, postedDate }) => ({
+      url: `${BASE_URL}/about/careers/${slug}`,
+      lastModified: postedDate,
     })),
   ];
 }

@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "test": "node --experimental-strip-types --test \"src/app/api/contact/formValidation.test.mts\""
+    "test": "node --experimental-strip-types --test \"src/app/api/contact/formValidation.test.mts\" \"src/app/api/careers/apply/applicationValidation.test.mts\""
   },
   "dependencies": {
     "@headlessui/react": "^2.2.3",
