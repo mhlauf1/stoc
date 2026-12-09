@@ -3002,6 +3002,34 @@
       },
       {
         "_type": "block",
+        "_key": "comp0",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "comp1",
+            "text": "Compensation",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "comp2",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "comp3",
+            "text": "Annual base salary range: $70,000 to $130,000.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
         "_key": "k00b0",
         "style": "h2",
         "markDefs": [],

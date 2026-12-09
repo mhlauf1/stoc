@@ -8,7 +8,7 @@ export default function PrivacyPage() {
     <main className="pt-[12vh] md:pt-[15vh] px-6 md:px-12 lg:px-32 py-16 md:py-24 prose prose-neutral max-w-5xl">
       <h1 className="font-gambetta tracking-tight">Privacy Policy</h1>
       <p>
-        <strong>Last Updated:</strong> September 29, 2025
+        <strong>Last Updated:</strong> December 9, 2026
       </p>
 
       <p>
@@ -23,6 +23,15 @@ export default function PrivacyPage() {
         <li>
           <strong>Contact Data:</strong> name, email address, phone number
           (optional), and message content you submit.
+        </li>
+        <li>
+          <strong>Job Application Data:</strong> if you apply for a role, the
+          details you give on the application form (name, contact details,
+          current city, employer and title, CPA status, experience, work
+          authorization, earliest start date, how you heard about us and your
+          choice about future openings), your resume and any cover letter, and
+          the campaign tags (UTM values) on the link you used to reach the
+          form.
         </li>
         <li>
           <strong>Device/Usage Data:</strong> IP address, user-agent, pages
@@ -52,6 +61,10 @@ export default function PrivacyPage() {
         <li>
           Send transactional and (with consent) marketing messages, including
           SMS;
+        </li>
+        <li>
+          Review job applications, contact applicants and, if you agree on the
+          application form, contact you about future openings;
         </li>
         <li>Measure performance and enhance security and fraud prevention;</li>
         <li>Comply with legal obligations and enforce our Terms.</li>
@@ -95,7 +108,8 @@ export default function PrivacyPage() {
       <ul>
         <li>
           <strong>Service Providers:</strong> e.g., email (Resend), hosting,
-          analytics, CRM, and SMS messaging vendors;
+          content and applicant management (Sanity), analytics, CRM, and SMS
+          messaging vendors;
         </li>
         <li>
           <strong>Legal & Safety:</strong> to comply with law or protect rights,
@@ -113,6 +127,14 @@ export default function PrivacyPage() {
         purposes outlined in this Policy, including regulatory/audit
         requirements (e.g., SMS consent records), and then delete or anonymize
         it.
+      </p>
+      <p>
+        <strong>Job applicants:</strong> we keep your application, resume and
+        cover letter for 12 months from the date you apply, and then delete
+        them. If you withdraw your consent or ask us to delete your
+        application sooner, we will stop contacting you and delete it, except
+        where the law requires us to keep it. If you join STOC, your
+        application becomes part of your employee records.
       </p>
 
       <h2>8. Your Rights & Choices</h2>
