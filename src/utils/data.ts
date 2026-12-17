@@ -57,8 +57,8 @@ export const servicesData: ServiceProps[] = [
         title: "Finance & Data Intelligence",
         Icon: BarChart3,
         description:
-            "Connecting underwriting, operational performance, and exit readiness through decision-grade analytics.",
-        longDesc: "STOC Advisory's Finance & Data Intelligence (FDI) offering helps private equity-backed and founder-led companies build a single, reliable view of performance across the deal and portfolio lifecycle. We partner alongside sponsors, CFOs, and operating leaders to centralize financial and operating data, link KPIs to EBITDA, and support better decisions from sourcing through exit.",
+            "FP&A, forecasting, and performance reporting for sponsor-backed companies, from close through exit.",
+        longDesc: "STOC Advisory's Finance & Data Intelligence (FDI) practice stands up and runs FP&A for private equity-backed and founder-led companies. We work alongside sponsors, CFOs, and controllers to build the budget, forecast, and reporting cadence a growing company needs, tie operating drivers to EBITDA and cash, and give leadership and the board numbers they can act on.",
         image: "/cds-main.jpg",
         href: "/services/finance-data-intelligence",
     },

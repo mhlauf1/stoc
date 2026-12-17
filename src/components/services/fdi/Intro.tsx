@@ -14,20 +14,20 @@ interface Step {
 const stepData: Step[] = [
   {
     id: 0,
-    title: "Centralize and standardize the data",
-    text: "Aggregate financial, operational, CRM, and site-level inputs into a consistent reporting structure so teams operate from one version of the truth.",
+    title: "Build the foundation",
+    text: "Clean up the chart of accounts, map entities and sites to a common reporting structure, and connect the GL, payroll, CRM, and operating systems so plans and actuals come from the same source.",
     number: "1",
   },
   {
     id: 1,
-    title: "Build driver-based insight",
-    text: "Develop KPI trees, unit economics, cohort views, and variance bridges that connect operating drivers to revenue, margin, cash flow, and valuation.",
+    title: "Plan from the drivers",
+    text: "Build driver-based budgets and rolling forecasts around the levers that move the business (volume, pricing, labor, productivity, mix), with scenarios that show what happens to EBITDA, cash, and covenants when those levers move.",
     number: "2",
   },
   {
     id: 2,
-    title: "Enable ongoing decision-making",
-    text: "Embed dashboards, reporting cadences, and scenario models that support deal teams, portfolio leadership, boards, and lenders throughout the hold period.",
+    title: "Run the monthly cycle",
+    text: "Install a close-to-report cadence: budget vs. actual, forecast reforecasts, variance commentary, and KPI dashboards delivered to management, the sponsor, and lenders on a fixed calendar. We run it with your team, then hand it off.",
     number: "3",
   },
 ];
@@ -62,17 +62,20 @@ const Intro: React.FC = () => (
         </span>
         <div className="h-px bg-neutral-300 w-[30px]" />
       </div>
-      <h2 className="text-neutral-800 text-2xl md:text-3xl lg:text-4xl max-w-[20ch] font-gambetta text-center md:text-start tracking-tight">
-        Finance & Data Intelligence for sponsors and operators
+      <h2 className="text-neutral-800 text-2xl md:text-3xl lg:text-4xl max-w-[28ch] font-gambetta text-center md:text-start tracking-tight">
+        The FP&A function your hold period needs, built and run alongside your
+        team
       </h2>
       <div className="flex flex-col gap-4 mt-6">
         <p className="tracking-tight md:max-w-[84ch] text-md md:text-lg text-start text-neutral-600">
-          STOC Advisory&apos;s Finance & Data Intelligence (FDI) offering helps
-          private equity-backed and founder-led companies build a single,
-          reliable view of performance across the deal and portfolio lifecycle.
-          We partner alongside sponsors, CFOs, and operating leaders to
-          centralize financial and operating data, link KPIs to EBITDA, and
-          support better decisions from sourcing through exit.
+          STOC Advisory&apos;s Finance & Data Intelligence (FDI) practice
+          stands up and runs FP&A for private equity-backed and founder-led
+          companies. We work alongside sponsors, CFOs, and controllers to build
+          the budget, forecast, and reporting cadence a growing company needs,
+          tie operating drivers to EBITDA and cash, and give leadership and the
+          board numbers they can act on. Clients get one version of the numbers,
+          a repeatable monthly cycle, and a finance team that is ahead of the
+          business, not reconciling it after the fact.
         </p>
       </div>
     </div>
@@ -101,23 +104,22 @@ const Intro: React.FC = () => (
               <StepItem title={title} text={text} number={number} />
             </motion.div>
           ))}
-          <div className="bg-[#041E40] py-5 mx-4 rounded-md">
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{
-                duration: 0.6,
-                ease: "easeOut",
-                delay: stepData.length * 0.1,
-              }}
-              viewport={{ once: true, amount: 0.1 }}
-              className="tracking-tight px-6 md:px-8 md:max-w-[84ch] text-md md:text-lg  text-start text-neutral-100"
-            >
-              Let&apos;s turn fragmented data into investment&#8209;grade
-              insight. Reach out to schedule a discovery session with our FDI
-              team.
-            </motion.p>
-          </div>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{
+              duration: 0.6,
+              ease: "easeOut",
+              delay: stepData.length * 0.1,
+            }}
+            viewport={{ once: true, amount: 0.1 }}
+            className="bg-[#041E40] mt-4 mx-4 px-6 py-6 md:px-8 rounded-md"
+          >
+            <p className="tracking-tight text-md md:text-lg text-start text-neutral-100">
+              Let&apos;s build a finance function that sees around corners.
+              Reach out to schedule a discovery session with our FDI team.
+            </p>
+          </motion.div>
         </div>
       </div>
 

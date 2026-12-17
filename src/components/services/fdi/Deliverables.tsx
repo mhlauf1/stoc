@@ -6,45 +6,45 @@ import { motion } from "framer-motion";
 const data = [
   {
     id: 0,
-    text: "1. Deal Sourcing & Market Intelligence Analytics",
+    text: "1. Post-Close FP&A Stand-Up",
     description:
-      "Target market segmentation, sizing, and fragmentation analysis, proprietary scoring models for growth, margin, and strategic fit, and CRM enrichment to prioritize outreach toward the most attractive opportunities.",
+      "Finance function assessment within the first 100 days, reporting calendar and close-to-report timeline, planning model build, and the roles, tools, and processes needed to run FP&A in-house.",
   },
   {
     id: 1,
-    text: "2. Diligence & Underwriting Analytics",
+    text: "2. Budgeting, Forecasting & Scenario Planning",
     description:
-      "Quality of Earnings normalization with underlying driver analysis, cohort-based revenue and margin analytics, unit economics and margin bridges, and forward-looking, driver-based financial models to pressure-test assumptions.",
+      "Annual operating budgets, rolling 12 to 18 month forecasts, driver-based revenue, labor, and headcount models, and upside / downside scenarios that pressure-test the plan before the board does.",
   },
   {
     id: 2,
-    text: "3. Operational KPI & Margin Visibility",
+    text: "3. Cash Flow, Liquidity & Covenant Forecasting",
     description:
-      "Weekly and monthly dashboards aligned to revenue, labor, pricing, and churn, KPI trees that link site-level and functional performance to P&L outcomes, and forecast vs. actual variance diagnostics.",
+      "13-week cash flow forecasts, working capital planning, capex and debt service modeling, and forward-looking covenant compliance so there are no surprises at the quarterly test.",
   },
   {
     id: 3,
-    text: "4. Platform & Roll-Up Performance Management",
+    text: "4. Management Reporting & Variance Analysis",
     description:
-      "Standardized KPIs and chart of accounts across entities, post-close performance tracking versus underwriting, synergy capture and integration monitoring, and benchmarking across sites or business units.",
+      "Monthly budget vs. actual and forecast vs. actual reporting, EBITDA and margin bridges, KPI trees that connect site and functional performance to the P&L, and plain-language variance commentary leadership can act on.",
   },
   {
     id: 4,
-    text: "5. Board, Lender & Stakeholder Reporting",
+    text: "5. Platform & Add-On Integration",
     description:
-      "Automated, drillable reporting packs with consistent metrics, covenant monitoring and liquidity forecasting, and data-backed narratives for investment committees, boards, and lenders.",
+      "Standardized chart of accounts and KPI definitions across acquired entities, consolidated reporting for buy-and-build platforms, synergy tracking against the deal model, and site-level benchmarking.",
   },
   {
     id: 5,
-    text: "6. Exit Readiness & Value Realization Analytics",
+    text: "6. Board, Lender & Sponsor Reporting",
     description:
-      "Historical KPI continuity and defensible EBITDA bridges, performance attribution for operational improvements, buyer-ready dashboards demonstrating scalability and repeatability, and portfolio-wide data room analytics.",
+      "Automated, drillable board and lender packs with consistent metrics, performance against the underwriting case, and data-backed narratives for investment committees and operating partners.",
   },
   {
     id: 6,
-    text: "7. Sponsor-Level Portfolio Intelligence",
+    text: "7. Exit Readiness & Value Creation Tracking",
     description:
-      "Cross-portfolio benchmarking, playbook effectiveness tracking, and capital allocation analytics to inform where to invest, where to intervene, and how to replicate what is working.",
+      "Historical KPI continuity and defensible adjusted EBITDA, attribution of operating improvements to value created, credible forward projections, and buyer-ready reporting that shows the business is scalable and repeatable.",
   },
 ];
 

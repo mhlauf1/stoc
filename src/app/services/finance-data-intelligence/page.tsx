@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Finance & Data Intelligence | STOC Advisory",
   description:
-    "Finance and data intelligence services: financial reporting, KPI dashboards, and data-driven decision support for middle-market businesses.",
+    "FP&A, forecasting, and performance reporting for sponsor-backed companies, from close through exit.",
 };
 
 const FinanceDataIntelligencePage = () => {

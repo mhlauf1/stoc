@@ -58,8 +58,8 @@ const Hero: React.FC = () => (
           variants={textVariants}
           className="text-[#c8dce8] text-lg md:text-xl mt-4 md:max-w-[40ch] tracking-tight leading-relaxed"
         >
-          Connecting underwriting, operational performance, and exit readiness
-          through decision-grade analytics.
+          FP&A, forecasting, and performance reporting for sponsor-backed
+          companies, from close through exit.
         </motion.p>
       </div>
     </div>
